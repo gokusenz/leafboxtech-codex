@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --site-bg: radial-gradient(circle at top, #020617, #020617 55%, #000308);
+}
+
+:root[data-theme="holiday"] {
+  --site-bg: radial-gradient(circle at 20% 20%, #2f0f1d, #04050f 70%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100;
+  background-image: var(--site-bg);
+  min-height: 100vh;
+}
+
+a {
+  @apply text-inherit no-underline;
+}
+
+.focus-ring {
+  @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-holiday;
+}
+
+.snow-layer {
+  pointer-events: none;
+  background-image: theme("backgroundImage.snowfall");
+  opacity: 0.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

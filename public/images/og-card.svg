@@ -1,0 +1,20 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+  <circle cx="250" cy="200" r="140" fill="#f87171" fill-opacity="0.35"/>
+  <circle cx="950" cy="150" r="180" fill="#facc15" fill-opacity="0.2"/>
+  <text x="80" y="340" fill="#ffffff" font-size="72" font-family="Space Grotesk, Arial, sans-serif" font-weight="600">
+    LeafBox Technologies
+  </text>
+  <text x="80" y="410" fill="#fef3c7" font-size="32" font-family="Space Grotesk, Arial, sans-serif">
+    Holiday-ready cloud intelligence & UX systems
+  </text>
+  <text x="80" y="470" fill="#a5b4fc" font-size="24" font-family="Space Grotesk, Arial, sans-serif">
+    Christmas window · 01 Dec — 07 Jan · Asia/Bangkok
+  </text>
+</svg>

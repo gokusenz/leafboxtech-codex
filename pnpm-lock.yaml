@@ -1,0 +1,7 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+# Placeholder lock. Run `pnpm install` to resolve full dependency graph.

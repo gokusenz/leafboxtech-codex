@@ -1,0 +1,12 @@
+node_modules
+.next
+.turbo
+dist
+out
+coverage
+.DS_Store
+*.log
+*.local
+playwright-report
+test-results
+pnpm-debug.log

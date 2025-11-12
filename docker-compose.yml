@@ -1,0 +1,16 @@
+services:
+  web:
+    build:
+      context: .
+    command: sh -c "pnpm install && pnpm dev"
+    environment:
+      - DEV_PORT=${DEV_PORT:-3000}
+    ports:
+      - "${DEV_PORT:-3000}:${DEV_PORT:-3000}"
+    volumes:
+      - .:/app
+      - pnpm-store:/pnpm
+    restart: unless-stopped
+
+volumes:
+  pnpm-store:
